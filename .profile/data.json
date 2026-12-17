@@ -1,7 +1,7 @@
 {
- "key": "a45f9d48",
+ "key": "3e487b6b",
  "stars": 0,
- "contributions": 16,
+ "contributions": 17,
  "repos": 4,
  "followers": 1,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 5,
     "day": 17,
     "today": true
    },
@@ -143,7 +143,55 @@
   "current": 2,
   "longest": 2
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "Qiro",
+   "url": "https://github.com/kotikdetka/Qiro",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "windhawk-mods",
+   "url": "https://github.com/kotikdetka/windhawk-mods",
+   "text": "The official collection of Windhawk mods",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "windhawk-mods",
+   "url": "https://github.com/ramensoftware/windhawk-mods",
+   "text": "The official collection of Windhawk mods",
+   "fork": false,
+   "stars": 1227,
+   "language": "C++",
+   "topics": [
+    "api-hooking",
+    "customization",
+    "desktop-customization",
+    "hooking",
+    "modding",
+    "mods",
+    "ricing",
+    "start-menu",
+    "taskbar",
+    "taskbar-customization"
+   ]
+  },
+  {
+   "name": "radial-window-switcher",
+   "url": "https://github.com/kotikdetka/radial-window-switcher",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ],
  "all": [
   {
    "name": "Qiro",
