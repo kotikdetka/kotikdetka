@@ -1,5 +1,5 @@
 {
- "key": "f4c1bb3c",
+ "key": "28fd935b",
  "stars": 4,
  "contributions": 30,
  "repos": 4,
@@ -151,7 +151,7 @@
    "url": "https://github.com/ramensoftware/windhawk-mods",
    "text": "The official collection of Windhawk mods",
    "fork": false,
-   "stars": 1243,
+   "stars": 1244,
    "language": "C++",
    "topics": [
     "api-hooking",
