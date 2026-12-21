@@ -1,5 +1,5 @@
 {
- "key": "28fd935b",
+ "key": "e238263a",
  "stars": 4,
  "contributions": 30,
  "repos": 4,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 2
  },
  "pins": [
@@ -151,7 +155,7 @@
    "url": "https://github.com/ramensoftware/windhawk-mods",
    "text": "The official collection of Windhawk mods",
    "fork": false,
-   "stars": 1244,
+   "stars": 1245,
    "language": "C++",
    "topics": [
     "api-hooking",
