@@ -1,13 +1,13 @@
 {
- "key": "4b129e38",
+ "key": "fa550387",
  "stars": 6,
- "contributions": 71,
+ "contributions": 73,
  "repos": 4,
  "followers": 1,
  "languages": [
   [
    "Rust",
-   46594513
+   46658443
   ],
   [
    "Python",
@@ -23,15 +23,15 @@
   ],
   [
    "JavaScript",
-   57056
-  ],
-  [
-   "CSS",
-   30736
+   57102
   ],
   [
    "HTML",
-   29680
+   31354
+  ],
+  [
+   "CSS",
+   30817
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 9,
     "day": 26,
     "today": true
    }
@@ -175,7 +175,7 @@
    "url": "https://github.com/ramensoftware/windhawk-mods",
    "text": "The official collection of Windhawk mods",
    "fork": false,
-   "stars": 1265,
+   "stars": 1266,
    "language": "C++",
    "topics": [
     "api-hooking",
